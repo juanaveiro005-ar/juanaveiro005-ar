@@ -1,3 +1,6 @@
+## Hola, soy Juan José Aveiro Reyes 👋
+
+Estudiante de 4° año de Ingeniería en Informática en la Universidad Politécnica y Artística del Paraguay (UPAP), basado en Luque, Paraguay. Me enfoco en el desarrollo de aplicaciones web y de escritorio con JavaScript, TypeScript y bases de datos relacionales y en tiempo real.
 ## 🚀 Proyecto Destacado
 
 ### [Cobranzas Pro (Demo)](https://github.com/juanaveiro005-ar/cobranzas-pro-demo)
